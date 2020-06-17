@@ -9,6 +9,7 @@ The first task of the icp is to create rock paper and scissors game.so for this 
 ![](https://github.com/anmisha25/webicp3/blob/master/aftrgame.png)
 Now we do the second task that is the responsive web page
 ![](https://github.com/anmisha25/webicp3/blob/master/res1.png)
+![](https://github.com/anmisha25/webicp3/blob/master/res2.png)
 
 
 
