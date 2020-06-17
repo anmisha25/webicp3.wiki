@@ -8,3 +8,4 @@ The first task of the icp is to create rock paper and scissors game.so for this 
 4)we see the response.
 ![](https://github.com/anmisha25/webicp3/blob/master/aftrgame.png)
 
+
